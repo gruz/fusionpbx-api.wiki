@@ -161,7 +161,7 @@ Just in case, a response should look like
     "add_date":"2017-05-13 01:26:14"
 
 }
-```# Login and authentication
+```# Create an extension (SIP phone number)
 
 Login will return 2 tokens: *Access token* and *Refresh token*.
 
