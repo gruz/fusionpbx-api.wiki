@@ -176,7 +176,13 @@ Content-Type:application/json' -d '
     "password":"100"
 }
 }'
-```# Login and authentication
+```
+
+
+
+
+
+# Login and authentication
 
 Login will return 2 tokens: *Access token* and *Refresh token*.
 
