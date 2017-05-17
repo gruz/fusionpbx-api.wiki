@@ -1,9 +1,24 @@
-Ceate a domain name (team) using a subdomain at the default domain
+# Create a domain
+## Create a domain name (team) using a subdomain at the default domain
+
 ```
 curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
 {
     "team":{
         "domain_name":"test01",
+        "email":"gruzua@gmail.com",
+        "password":"12341234",
+        "username":"gruzua"
+    }
+}'
+```
+
+## Create a domain name team using own domain
+```
+curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
+{
+    "team":{
+        "domain_name":"test01.com",
         "email":"gruzua@gmail.com",
         "password":"12341234",
         "username":"gruzua"
