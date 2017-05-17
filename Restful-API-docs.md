@@ -1,4 +1,4 @@
-Ceate a domain name
+Ceate a domain name (team) using a subdomain at the default domain
 ```
 curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
 {
