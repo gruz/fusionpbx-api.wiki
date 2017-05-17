@@ -87,7 +87,7 @@ Login will return 2 tokens: *access token* and *refresh token*.
 
 *Access token* is returned as JSON, while *refresh token* is written to cookie.
 
-![Refresh token coockie example](refresh_token_in_cookie.png)
+![Refresh token cookie example](refresh_token_in_cookie.png)
 
 #### Request
 
