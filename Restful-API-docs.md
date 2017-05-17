@@ -144,5 +144,16 @@ curl -kX GET https://enli01.tk:444/user  -H 'Authorization: Bearer eyJ0eXAiOiJKV
 
 Just in case, a response should look like
 ```JSON
-{"user_uuid":"2790c000-377b-11e7-9680-27dc27e9ebca","domain_uuid":"278ece70-377b-11e7-a380-035c4b522c13","username":"gruzua","contact_uuid":"278fb7b0-377b-11e7-b558-9f39190a83d5","user_status":null,"api_key":null,"user_enabled":"true","add_user":"admin","add_date":"2017-05-13 01:26:14"}
-```
+{
+
+    "user_uuid":"2790c000-377b-11e7-9680-27dc27e9ebca",
+    "domain_uuid":"278ece70-377b-11e7-a380-035c4b522c13",
+    "username":"gruzua",
+    "contact_uuid":"278fb7b0-377b-11e7-b558-9f39190a83d5",
+    "user_status":null,
+    "api_key":null,
+    "user_enabled":"true",
+    "add_user":"admin",
+    "add_date":"2017-05-13 01:26:14"
+
+}```
