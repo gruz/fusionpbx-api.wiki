@@ -26,7 +26,7 @@ E.g. `"domain_name":"test01.com",` will create `text01.com` domain.
 
 ## Create a domain using a subdomain at the default domain
 
-```
+```bash
 curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
 {
     "team":{
@@ -40,7 +40,7 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 
 ## Create a domain name team using own domain
 
-```
+```bash
 curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
 {
     "team":{
