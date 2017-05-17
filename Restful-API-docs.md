@@ -5,10 +5,10 @@
 - [Create a domain](#create-a-domain)
   - [Create a domain using a subdomain at the default domain](#create-a-domain-using-a-subdomain-at-the-default-domain)
   - [Create a domain name team using own domain](#create-a-domain-name-team-using-own-domain)
-  - [Response example](#response-example)
+  - [Response](#response)
 - [Login](#login)
       - [Request](#request)
-      - [Response](#response)
+      - [Response](#response-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -51,7 +51,7 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 }'
 ```
 
-## Response example
+## Response
 ```json
 {
   "domain_name": "test08.com",
