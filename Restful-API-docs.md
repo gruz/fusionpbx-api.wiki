@@ -1,4 +1,11 @@
 # Create a domain
+
+When creating a domain it checks for a dot in domain_name parameter. If there is a dot, it creates a separate doman. If there is no a dot, it creates a subdomain of the main system domain.
+
+E.g. `"domain_name":"test01",` will create `text01.enli01.tk` domain.
+
+E.g. `"domain_name":"test01.com",` will create `text01.com` domain.
+
 ## Create a domain name (team) using a subdomain at the default domain
 
 ```
@@ -14,6 +21,7 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 ```
 
 ## Create a domain name team using own domain
+
 ```
 curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
 {
