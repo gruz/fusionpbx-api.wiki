@@ -83,9 +83,13 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 
 # Login and authentication
 
-Login will return 2 tokens: *access token* and *refresh token*.
+Login will return 2 tokens: *Access token* and *Refresh token*.
 
-*Access token* is returned as JSON, while *refresh token* is written to cookie.
+*Access token* is returned as JSON, while *Refresh token* is written to cookie.
+
+*Access token* is short-lived. *Refresh token* is used to get new *Access token*
+
+*Access token* is sent in each request header
 
 
 #### Request example
