@@ -95,7 +95,7 @@ To authenticate  *Access token* is sent in each request header like `Authorizati
 
 #### Request example
 
-```
+```bash
 curl -kX POST https://enli01.tk:444/login -H 'Content-Type:application/json' -d '
 {
     "username":"gruzua",
