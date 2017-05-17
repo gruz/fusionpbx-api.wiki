@@ -29,7 +29,7 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
 {
     "team":{
-        "domain_name":"test01.com",
+        "domain_name":"test8.com",
         "email":"gruzua@gmail.com",
         "password":"12341234",
         "username":"gruzua"
@@ -37,7 +37,35 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 }'
 ```
 
-### Response
+### Response example
+```json
+{
+  "domain_name": "test08.com",
+  "domain_enabled": "true",
+  "domain_description": "Created via api at 2017-05-17 14:30:10",
+  "domain_uuid": "54cd6070-3b0d-11e7-bf5a-4be762d404ce",
+  "message": "Team created. Login using username <b>gruzua</b>, domain name <b>test08.com</b> and password <b>12341234</b>",
+  "admin_user": {
+    "username": "gruzua",
+    "user_enabled": "true",
+    "add_user": "admin",
+    "add_date": "2017-05-17 14:30:10",
+    "user_uuid": "54ce8460-3b0d-11e7-8738-a1191cdaea1b",
+    "contact": {
+      "contact_type": "user",
+      "contact_nickname": "gruzua@gmail.com",
+      "contact_uuid": "54cdc4b0-3b0d-11e7-888f-c38f274a1cd2",
+      "contact_email": {
+        "email_primary": 1,
+        "email_address": "gruzua@gmail.com",
+        "contact_email_uuid": "54ce1c30-3b0d-11e7-8f5b-d30c8be8c26e"
+      }
+    }
+  }
+}
+```
+
+
 
 # Login
 
