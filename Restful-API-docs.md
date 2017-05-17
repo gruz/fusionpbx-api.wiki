@@ -9,6 +9,7 @@
 - [Login and authentication](#login-and-authentication)
       - [Request example](#request-example)
       - [Response example](#response-example-1)
+      - [Authenticated request example](#authenticated-request-example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -87,9 +88,9 @@ Login will return 2 tokens: *Access token* and *Refresh token*.
 
 *Access token* is returned as JSON, while *Refresh token* is written to cookie.
 
-*Access token* is short-lived. *Refresh token* is used to get new *Access token*
+*Access token* is short-lived. *Refresh token* is used to get new *Access token* before it's expired.
 
-*Access token* is sent in each request header
+To authenticate  *Access token* is sent in each request header like `Authorization: Bearer TOKEN`
 
 
 #### Request example
@@ -120,3 +121,5 @@ curl -kX POST https://enli01.tk:444/login -H 'Content-Type:application/json' -d 
   "user_uuid": "44f5bd50-3778-11e7-8fec-75ee0510eff4"
 }
 ```
+
+#### Authenticated request example
