@@ -9,7 +9,7 @@ E.g. `"domain_name":"text01.enli01.tk",` will create `text01.enli01.tk` domain.
 E.g. `"domain_name":"test01.com",` will create `text01.com` domain.
 
 
-## Create a domain name (team) using a subdomain at the default domain
+## Create a domain using a subdomain at the default domain
 
 ```
 curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d '
