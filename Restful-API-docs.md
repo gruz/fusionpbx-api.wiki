@@ -37,6 +37,8 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 }'
 ```
 
+### Response
+
 # Login
 
 ```
