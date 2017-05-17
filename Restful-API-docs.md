@@ -6,7 +6,7 @@
   - [Create a domain using a subdomain at the default domain](#create-a-domain-using-a-subdomain-at-the-default-domain)
   - [Create a domain name team using own domain](#create-a-domain-name-team-using-own-domain)
   - [Response example](#response-example)
-- [Login](#login)
+- [Login and authentication](#login-and-authentication)
       - [Request example](#request-example)
       - [Response example](#response-example-1)
 
@@ -81,7 +81,7 @@ curl -kX POST https://enli01.tk:444/signup -H 'Content-Type:application/json' -d
 
 
 
-# Login
+# Login and authentication
 
 Login will return 2 tokens: *access token* and *refresh token*.
 
