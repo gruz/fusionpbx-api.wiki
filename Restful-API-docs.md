@@ -4,7 +4,10 @@ When creating a domain it checks for a dot in domain_name parameter. If there is
 
 E.g. `"domain_name":"test01",` will create `text01.enli01.tk` domain.
 
+E.g. `"domain_name":"text01.enli01.tk",` will create `text01.enli01.tk` domain.
+
 E.g. `"domain_name":"test01.com",` will create `text01.com` domain.
+
 
 ## Create a domain name (team) using a subdomain at the default domain
 
