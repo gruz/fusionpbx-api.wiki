@@ -10,6 +10,7 @@
       - [Request example](#request-example)
       - [Response example](#response-example-1)
       - [Authenticated request example](#authenticated-request-example)
+      - [Refresh token](#refresh-token)
 - [Create an extension (SIP phone number)](#create-an-extension-sip-phone-number)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -161,6 +162,14 @@ Just in case, a response should look like
 
 }
 ```
+
+#### Refresh token
+
+Remember, we saved cookies when logging in with keys `-b cookies.txt -c cookies.txt`
+
+Not it's time to get the cookie to use the refresh token.
+
+curl -kX POST https://enli01.tk:444/login/refresh -b cookies.txt -c cookies.txt
 
 
 # Create an extension (SIP phone number)
