@@ -1,3 +1,6 @@
+
+NOT READY. Code approach is still in progress
+
 |Code|Description               |
 |----|--------------------------|
 |400 |Invalid credentials       |
