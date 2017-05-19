@@ -13,7 +13,8 @@
   - [Authentication](#authentication)
     - [Authenticated request example](#authenticated-request-example)
   - [Refresh](#refresh)
-    - [Refresh token example](#refresh-token-example)
+    - [Refresh token request example](#refresh-token-request-example)
+    - [Refresh token response example](#refresh-token-response-example)
 - [Create an extension (SIP phone number)](#create-an-extension-sip-phone-number)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -171,7 +172,7 @@ Just in case, a response should look like
 
 ## Refresh
 
-### Refresh token example
+### Refresh token request example
 
 Remember, we saved cookies when logging in with keys `-b cookies.txt -c cookies.txt`
 
@@ -181,7 +182,7 @@ Not it's time to get the cookie to use the refresh token.
 curl -kX POST https://enli01.tk:444/login/refresh -b cookies.txt -c cookies.txt
 ```
 
-*Response example*
+### Refresh token response example
 
 ```json
 {
