@@ -1,2 +1,3 @@
 
-  Documentation is actively developed together with the project
+Documentation is actively developed together with the project
+
