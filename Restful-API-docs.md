@@ -10,8 +10,10 @@
   - [Login](#login)
     - [Login request example](#login-request-example)
     - [Login response example](#login-response-example)
+  - [Authentication](#authentication)
     - [Authenticated request example](#authenticated-request-example)
-      - [Refresh token example](#refresh-token-example)
+  - [Refresh](#refresh)
+    - [Refresh token example](#refresh-token-example)
 - [Create an extension (SIP phone number)](#create-an-extension-sip-phone-number)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -138,6 +140,8 @@ Set-Cookie: refreshToken=eyJpdiI6InkyR1pWc0VNcGdxcnBObTBkUE1Qd0E9PSIsInZhbHVlIjo
 }
 ```
 
+## Authentication
+
 ### Authenticated request example
 
 Let's request logged in user's information using the access token.
@@ -165,7 +169,9 @@ Just in case, a response should look like
 }
 ```
 
-#### Refresh token example
+## Refresh
+
+### Refresh token example
 
 Remember, we saved cookies when logging in with keys `-b cookies.txt -c cookies.txt`
 
