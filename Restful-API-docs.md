@@ -7,9 +7,10 @@
   - [Create a domain name team using own domain](#create-a-domain-name-team-using-own-domain)
   - [Response example](#response-example)
 - [Login and authentication](#login-and-authentication)
-      - [Request example](#request-example)
-      - [Response example](#response-example-1)
-      - [Authenticated request example](#authenticated-request-example)
+  - [Login](#login)
+    - [Login request example](#login-request-example)
+    - [Login response example](#login-response-example)
+    - [Authenticated request example](#authenticated-request-example)
       - [Refresh token example](#refresh-token-example)
 - [Create an extension (SIP phone number)](#create-an-extension-sip-phone-number)
 
@@ -94,8 +95,9 @@ Login will return 2 tokens: *Access token* and *Refresh token*.
 
 To authenticate  *Access token* is sent in each request header like `Authorization: Bearer TOKEN`
 
+## Login
 
-#### Request example
+### Login request example
 
 
 ```bash
@@ -109,7 +111,7 @@ curl -kX POST https://enli01.tk:444/login -b cookies.txt -c cookies.txt -D heade
 ```
 
 
-#### Response example
+### Login response example
 
 *Cookie part example:*
 
@@ -136,7 +138,7 @@ Set-Cookie: refreshToken=eyJpdiI6InkyR1pWc0VNcGdxcnBObTBkUE1Qd0E9PSIsInZhbHVlIjo
 }
 ```
 
-#### Authenticated request example
+### Authenticated request example
 
 Let's request logged in user's information using the access token.
 
